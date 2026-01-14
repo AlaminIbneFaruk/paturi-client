@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "slug": "full-meals",
+    "name": "Full Meals",
+    "description": "A collection of rice- and flour-based full meals enjoyed around the world, featuring hearty main dishes, diverse flavors, and cultural specialties.",
+    "image": "/images/categories/full-meals.png",
+    "isActive": true,
+    "priority": 1
+  },
+  {
+    "id": 2,
+    "slug": "meat-items",
+    "name": "Meat Items",
+    "description": "Chicken, beef, and mutton preparations",
+    "image": "/images/categories/meat.png",
+    "isActive": true,
+    "priority": 2
+  },
+  {
+    "id": 3,
+    "slug": "snacks-fast-food",
+    "name": "Snacks & Fast Food",
+    "description": "Singara, samosa, chops, and quick bites",
+    "image": "/images/categories/snacks.png",
+    "isActive": true,
+    "priority": 3
+  },
+  {
+    "id": 4,
+    "slug": "desserts",
+    "name": "Desserts",
+    "description": "Traditional sweets and desserts",
+    "image": "/images/categories/desserts.png",
+    "isActive": true,
+    "priority": 4
+  },
+  {
+    "id": 5,
+    "slug": "beverages",
+    "name": "Beverages",
+    "description": "Soft drinks, traditional drinks, and juices",
+    "image": "/images/categories/beverages.png",
+    "isActive": true,
+    "priority": 5
+  },
+  {
+    "id": 6,
+    "slug": "combos",
+    "name": "Combo Meals",
+    "description": "Value meals and set menus",
+    "image": "/images/categories/combos.png",
+    "isActive": true,
+    "priority": 6
+  }
+]

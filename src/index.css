@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "mytheme";
+  default: true; /* set as default */
+  prefersdark: false; /* set as default dark mode (prefers-color-scheme:dark) */
+  color-scheme: light; /* color of browser-provided UI */
+
+  --color-base-100: "#FFFFFF";
+  --color-base-200: "#F2F0E0";
+  --color-base-300: oklch(92% 0.04 240);
+  --color-base-content: oklch(20% 0.05 240);
+  --color-primary: "#EA580C";
+  --color-primary-content: "#f0f0f0";
+  --color-secondary: "#FB923C";
+  --color-secondary-content: "#f0f0f0";
+  --color-accent: "#1FB2A6";
+  --color-accent-content: "#f0f0f0";
+  --color-neutral: "#2A323C";
+  --color-neutral-content: "#f0f0f0";
+  --color-info: "#3ABFF8";
+  --color-info-content: "#f0f0f0";
+  --color-success: "#36D399";
+  --color-success-content: "#f0f0f0";
+  --color-warning: "#FBBD23";
+  --color-warning-content: "#f0f0f0";
+  --color-error: "#F87272";
+  --color-error-content: "#f0f0f0";
+
+  /* border radius */
+  --radius-selector: 1rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.5rem;
+
+  /* base sizes */
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+
+  /* border size */
+  --border: 1px;
+
+  /* effects */
+  --depth: 1;
+  --noise: 0;
+}
